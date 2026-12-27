@@ -1,6 +1,8 @@
 # poi-onchain
 
-The CKB steps behind [POI: Proof of Identity](https://poi.cellula.id), a browser platformer that teaches identity on Nervos CKB, as small runnable examples. Each floor of the game is one real chain operation; each example here is that operation alone, in a few lines of [CCC](https://github.com/ckb-devrel/ccc) and [cellula-sdk](https://www.npmjs.com/package/cellula-sdk).
+> The game ended on 2026-12-27 and this repository is archived. `npm run seal <name>` no longer works, because it read the public key from the game; `npm run seal` without a name still does.
+
+The CKB steps behind POI: Proof of Identity, a browser platformer that taught identity on Nervos CKB, as small runnable examples. Each floor of the game was one real chain operation; each example here is that operation alone, in a few lines of [CCC](https://github.com/ckb-devrel/ccc) and [cellula-sdk](https://www.npmjs.com/package/cellula-sdk).
 
 Everything runs on the CKB testnet, except one example that reads mainnet. Examples that would spend CKB build and sign the transaction, and send it only with `--send`.
 
