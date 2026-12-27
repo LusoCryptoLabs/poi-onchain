@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@ckb-ccc/core": "^1.23.0",
-    "cellula-sdk": "^0.2.1"
+    "cellula-sdk": "^0.3.22"
   },
   "devDependencies": {
     "@ckb-ccc/connector": "^2.3.2",
